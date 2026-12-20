@@ -1,0 +1,6 @@
+{
+  "name": "RR CHERISH",
+  "description": "More Nuts, More Cherish — Premium homemade Dry Fruits Ladoo, Honey Mixed Nuts, and healthy gourmet delights crafted with love in Kovilpatti, Thoothukudi, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
